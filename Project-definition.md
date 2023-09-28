@@ -14,18 +14,23 @@
 - Form builder View interface: renders the Form from the JSON manifest.
 - Form builder Editor **Submit** configuration.
 
-### Functional requirements
-
-- WYSIWYG (the editor-mode should look exactly like the final user-mode result).
-- Save the Form builder's state into the browser's `local storage` (5M limit).
-
 ## Out scope
 
 ...
 
+# Functional requirements
+
+- WYSIWYG (the editor-mode should look exactly like the final user-mode result).
+- Save the Form builder's state into the browser's `local storage` (5M limit).
+
+## Features
+
+- Be able to add ...
+
 # Technological stack
 
 - We build on [NG-zorro (Angular)](https://ng.ant.design/components/overview/en) form and [input components](https://ng.ant.design/components/input/en).
+- NG-zorro uses Ant design system. 
 
 # Team
 
@@ -53,3 +58,7 @@
 ## Blanka
 
 - [ ] To be specified.
+
+# License
+
+Apache 2.0?
