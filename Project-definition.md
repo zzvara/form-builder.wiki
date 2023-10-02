@@ -4,6 +4,9 @@
 
 # Goals
 
+- Provide a robust and user-friendly platform for creating forms effortlessly.
+- Streamline the form-building process by offering a feature-rich editor interface.
+
 ## In scope
 
 - Form builder **Editor** interface (**editor-mode**).
@@ -25,7 +28,30 @@
 
 ## Features
 
-- Be able to add ...
+- Drag-and-Drop Functionality:
+  - Enable users to intuitively drag and drop form components within the editor.
+- Configurable Components:
+  - Provide customization options for each form component, including validation rules, styling, conditional logic, etc.
+- Undo/Redo Capability:
+  - Allow users to easily revert or reapply changes made during the form-building process.
+- Responsive Design:
+  - The form builder interface is responsive, users can use it with different screen sizes.
+- Versioning Support:
+  - Versioning support for forms, enabling users to track and manage changes over time.
+- Real-Time Collaboration:
+  - Collaborative features that enable multiple users to edit a form simultaneously.
+- Conditional Logic:
+  - Allow users to define conditional logic, enabling dynamic visibility or required status of form components based on certain conditions.
+- Accessibility Compliance:
+  - Ensure the form builder adheres to accessibility standards.
+- Integration with external data:
+  - Allow users to populate the form dynamically from external APIs.
+- Internationalization Support:
+  - Allow users to create forms in different languages and ensure globalization.
+- Form Analytics:
+  - Integrate analytics features to track user interactions.
+- Customizable Themes:
+  - Allow users to customize the look and feel of forms by providing theme options for colors, fonts, and overall styling.
 
 # Technological stack
 
