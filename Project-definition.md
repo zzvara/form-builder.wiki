@@ -18,7 +18,7 @@
 - Form builder Editor **Submit** configuration.
 
 ## Out scope
-
+- Mobile view of the editing interface.
 ...
 
 # Functional requirements
@@ -52,6 +52,10 @@
   - Integrate analytics features to track user interactions.
 - Customizable Themes:
   - Allow users to customize the look and feel of forms by providing theme options for colors, fonts, and overall styling.
+- Form Templates: 
+  - Provide a library of pre-designed form templates that users can start with, making the form creation process even more efficient.
+- Email send:
+  - Selecting a version that can be sent by email instead of the downloadable file of the exported form.
 
 # Technological stack
 
