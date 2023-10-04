@@ -56,6 +56,10 @@
   - Provide a library of pre-designed form templates that users can start with, making the form creation process even more efficient.
 - Email send:
   - Selecting a version that can be sent by email instead of the downloadable file of the exported form.
+- Image and File Upload: 
+  - Include the ability for users to add image and file upload fields to their forms, with support for different file types and size restrictions.
+- Auto-Save and Drafts: 
+  - Automatically save form drafts so that users can pick up where they left off if they need to leave the form-building process temporarily.
 
 # Technological stack
 
