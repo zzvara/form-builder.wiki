@@ -21,6 +21,7 @@
 - Mobile view of the editing interface.
 - Real-Time Collaboration
   - Collaborative features that enable multiple users to edit a form simultaneously.
+- User management
 
 # Functional requirements
 
@@ -59,6 +60,12 @@
   - Include the ability for users to add image and file upload fields to their forms, with support for different file types and size restrictions.
 - Auto-Save and Drafts: 
   - Automatically save form drafts so that users can pick up where they left off if they need to leave the form-building process temporarily.
+- Test
+  - Be able to provide correct answers / scores for the question components. Automatically correct the whole test based on the provided information.
+- Restrict the questionnaire
+  - By user or by time.
+- Create collapsable sections
+  - For questions that belong together thematically.
 
 # Technological stack
 
