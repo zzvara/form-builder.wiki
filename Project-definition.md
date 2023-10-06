@@ -19,7 +19,8 @@
 
 ## Out scope
 - Mobile view of the editing interface.
-...
+- Real-Time Collaboration
+  - Collaborative features that enable multiple users to edit a form simultaneously.
 
 # Functional requirements
 
@@ -38,8 +39,6 @@
   - The form builder interface is responsive, users can use it with different screen sizes.
 - Versioning Support:
   - Versioning support for forms, enabling users to track and manage changes over time.
-- Real-Time Collaboration:
-  - Collaborative features that enable multiple users to edit a form simultaneously.
 - Conditional Logic:
   - Allow users to define conditional logic, enabling dynamic visibility or required status of form components based on certain conditions.
 - Accessibility Compliance:
