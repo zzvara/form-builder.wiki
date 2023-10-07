@@ -66,6 +66,8 @@
   - By user or by time.
 - Create collapsable sections
   - For questions that belong together thematically.
+- [] NOT DISCUSSED - Grid on the interface:
+  - Can be switched in-off -> Dragged items could be placed in a systematic location.
 
 # Technological stack
 
